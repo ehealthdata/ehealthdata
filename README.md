@@ -1,16 +1,26 @@
-## Hi there 👋
+# ehealthdata
 
-<!--
-**ehealthdata/ehealthdata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Health Data Science | Epidemiology | R & Python
 
-Here are some ideas to get you started:
+Welcome!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an MSc student in Epidemiology and Biomedical Data Science at the University of Oulu, Finland, with a background in clinical nursing and a previous master's in public health.
+
+I am interested in using health data to understand health outcomes, identify patterns and support evidence-based healthcare research.
+
+### Areas of Interest
+- Epidemiology and biostatistics
+- Health data analysis
+- Clinical research
+- Data cleaning and preparation
+- Statistical modelling
+
+### Tools
+- R
+- Python
+- SPSS
+- Git and GitHub
+
+### Projects
+Coming soon: practical projects in epidemiology and health data analysis.
+
