@@ -1,26 +1,30 @@
-# ehealthdata
+# Hi, I'm Carolina Roldan 👋
 
-### Health Data Science | Epidemiology | R & Python
+### Epidemiology | Biomedical Data Science | Health Data Analytics
 
-Welcome!
+I am a healthcare professional with a background in clinical practice and postgraduate training in Epidemiology and Public Health. I am currently pursuing an MSc in Epidemiology and Biomedical Data Science at the University of Oulu, Finland.
 
-I am an MSc student in Epidemiology and Biomedical Data Science at the University of Oulu, Finland, with a background in clinical nursing and a previous master's in public health.
+My professional interests lie at the intersection of epidemiology, biostatistics and health data analytics. I am particularly interested in using data-driven approaches to understand health outcomes and support evidence-based decision-making.
 
-I am interested in using health data to understand health outcomes, identify patterns and support evidence-based healthcare research.
+### 🎓 Education
+- MSc in Epidemiology and Biomedical Data Science — University of Oulu, Finland (in progress)
+- MSc in Epidemiology and Public Health
 
-### Areas of Interest
-- Epidemiology and biostatistics
-- Health data analysis
-- Clinical research
-- Data cleaning and preparation
-- Statistical modelling
+### 💻 Technical Skills
+- **Statistical analysis:** R
+- **Data analysis:** Python, pandas
+- **Research:** Epidemiological methods, biostatistics and statistical modelling
+- **Tools:** Jupyter Notebook, Git and GitHub
 
-### Tools
-- R
-- Python
-- SPSS
-- Git and GitHub
+### 🔬 Areas of Interest
+- Epidemiological research
+- Biomedical data science
+- Public health analytics
+- Health outcomes research
+- Reproducible research
 
-### Projects
-Coming soon: practical projects in epidemiology and health data analysis.
+### 📂 Projects
+Portfolio projects in epidemiological analysis, health data management and data visualization are currently in development.
 
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/eidy-carolina-roldan
