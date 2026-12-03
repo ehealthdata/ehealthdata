@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%">
+</p>
+
 # Hi, I'm Carolina Roldan 👋
 
 ### Epidemiology | Biomedical Data Science | Health Data Analytics
